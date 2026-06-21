@@ -1,4 +1,4 @@
-# Anon - An eCommerce Website
+# An eCommerce Website
 
 
 ECommerce Website is a fully responsive  maximum compatiblities in all mobile devices, built using HTML, CSS, and JavaScript.
